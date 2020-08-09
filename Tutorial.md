@@ -6,7 +6,7 @@
 
 > [CommonMark Spec](http://spec.commonmark.org/)
 
-​	  支持Latex格式数学公式
+支持Latex格式数学公式
 
 ### Markdown文件 Meta 信息（开头格式）
 
